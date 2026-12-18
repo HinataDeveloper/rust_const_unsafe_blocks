@@ -1,2 +1,3 @@
-# rust_const_unsafe_blocks
-Learning const and unsafe blocks in Rust Programming Language
+# Learning const and unsafe blocks in Rust Programming Language
+
+## You can find all my practices in snapshots folder
