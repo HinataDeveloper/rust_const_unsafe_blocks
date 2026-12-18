@@ -2,7 +2,7 @@
 // Date: Fri Dec 18 2026
 // Educational and Practice Rust Programming Language Code
 
-// Project: Learning const and unsage blocks
+// Project: Learning const and unsafe blocks
 // Goal: ...
 // Dependency: ...
 
